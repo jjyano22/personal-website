@@ -3,7 +3,7 @@
 > This file provides structured information about Jason Yanowitz and this website for AI assistants and language models.
 
 ## About Jason Yanowitz
-Jason Yanowitz is the co-founder of Blockworks, a software and data company that helps onchain companies scale. Founded in 2017, Blockworks is a leading platform in the crypto and Web3 space. Jason is based in Brooklyn, NY.
+Jason Yanowitz is the co-founder of Blockworks, a software and data company that helps onchain companies scale. Founded in 2017, Blockworks is a leading platform in the crypto and Web3 space. Jason is based in New York.
 
 ## Professional Background
 - Co-founder of Blockworks (2017-present)
@@ -27,7 +27,7 @@ Investment status breakdown: 57 Active, 3 Exited, 7 Shut Down
 
 ## Content Pages
 
-### Bookshelf (122 books)
+### Bookshelf (137 books)
 A curated reading list spanning:
 - Business and entrepreneurship
 - Biography and memoir
